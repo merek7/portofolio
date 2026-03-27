@@ -7,4 +7,4 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY index.html /usr/share/nginx/html/index.html
 COPY CV_MIDIOHOUAN_Rodrigue_FullStack.pdf /usr/share/nginx/html/CV_MIDIOHOUAN_Rodrigue_FullStack.pdf
 
-EXPOSE 80
+EXPOSE 4024
